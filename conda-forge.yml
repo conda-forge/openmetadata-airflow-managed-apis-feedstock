@@ -6,7 +6,7 @@ conda_build:
   pkg_format: '2'
 bot:
   automerge: true
-  inspection: update-all
+  inspection: update
   check_solvable: true
   run_deps_from_wheel: true
 conda_build_tool: rattler-build
